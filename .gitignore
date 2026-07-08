@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.uv-cache/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets
+data/raw/
+data/annotations/
+data/samples/
+
+# Outputs
+outputs/tables/
+outputs/figures/
+outputs/audit_notes/
+outputs/reports/
+
+# OS
+.DS_Store
